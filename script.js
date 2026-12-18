@@ -1539,10 +1539,21 @@ async function managerDelete(name) {
     }
 }
 
-// ── RESET button: clears Rest + both Injuries rows only ────────
+// ── FULL REST button: clears Rest dots, Injuries, and every used
+//    Bene/Vex dot (base, item and temp) in CERTES and QUALIA.
+//    Wounds and Anguish are left alone. ─────────────────────────
 document.getElementById('btn-reset-rest').addEventListener('click', () => {
+    // Rest + Injuries (not Wounds / Anguish)
     document.querySelectorAll('#stats-REST .dot, .injuries-dots .dot').forEach(dot => {
         dot.classList.remove('active');
     });
+
+    // Certes + Qualia + Ehnacements: empty every Bene and Vex row and remove Enhancements
+    document.querySelectorAll('.subsection[data-target]').forEach(sub => {
+        sub.querySelectorAll('.dots-container').forEach(row => setFilled(row, 0));
+        setEnh(sub, 0);
+        refreshCounts(sub);
+    });
+
     saveState();
 });
