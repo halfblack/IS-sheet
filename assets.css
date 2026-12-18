@@ -1,0 +1,354 @@
+/* ── ADD ASSET button (reuses SAVE's green scheme) ─────────────── */
+#btn-add-asset { background: #1a472a; border-color: #2d6a42; color: #7fff9a; }
+#btn-add-asset:active { background: #2d6a42; }
+
+/* ── Asset type tabs (filter list by type) ─────────────────────
+   Shared between the character sheet's asset list and the manager's
+   Library. "All" plus one tab per type present in the current data,
+   ordered per ASSET_TYPE_ORDER in script.js / assets.js.
+──────────────────────────────────────────────────────────────── */
+.asset-type-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 3px;
+	zoom: 150%;
+}
+
+.asset-type-tab {
+    background: #2a2a2a;
+    border: 1px solid #555;
+    color: #aaa;
+    border-radius: 14px;
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.asset-type-tab:active {
+    background: #383838;
+}
+
+.asset-type-tab-count {
+    opacity: 0.65;
+    font-weight: normal;
+    margin-left: 5px;
+}
+
+.asset-type-tab.active {
+    background: #333;
+    color: #fff;
+    border-color: #888;
+}
+
+.asset-type-tab[data-type="Spell"].active       { border-color: #a78bfa; color: #a78bfa; }
+.asset-type-tab[data-type="Incantation"].active { border-color: #22d3ee; color: #22d3ee; }
+.asset-type-tab[data-type="Ephemera"].active    { border-color: #fbbf24; color: #fbbf24; }
+.asset-type-tab[data-type="Kindled"].active     { border-color: #f97316; color: #f97316; }
+.asset-type-tab[data-type="Secret"].active      { border-color: #e879f9; color: #e879f9; }
+.asset-type-tab[data-type="Order"].active       { border-color: #60a5fa; color: #60a5fa; }
+.asset-type-tab[data-type="Forte"].active       { border-color: #4ade80; color: #4ade80; }
+
+/* ── Character filter (Library section) ─────────────────────── */
+.asset-filter-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.asset-filter-row .asset-form-label {
+    margin: 0;
+}
+
+.asset-filter-row .asset-select {
+    flex: 1 1 160px;
+    min-width: 0;
+}
+
+/* ── Asset list: masonry flow (Pinterest-style) ───────────────────
+   Cards fill top-to-bottom, then spill into the next column. Each
+   column is only as tall as its own content, so short and long
+   descriptions pack tightly instead of stretching a whole row.
+──────────────────────────────────────────────────────────────── */
+.asset-list {
+    column-count: 4;
+    column-gap: 8px;
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .asset-list { column-count: 2; }
+}
+
+@media (max-width: 480px) {
+    .asset-list { column-count: 1; }
+}
+
+.asset-empty {
+    column-span: all;
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+    text-align: center;
+    padding: 16px 0;
+}
+
+/* ── Asset card ──────────────────────────────────────────────── */
+.asset-card {
+    background: #262626;
+    border: 1px solid #3a3a3a;
+    border-left: 4px solid #666;
+    border-radius: 6px;
+    padding: 10px 12px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 8px;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.asset-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.asset-name {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.asset-badges {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+}
+
+.asset-type-badge {
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 10px;
+    border: 1px solid #666;
+    color: #ccc;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.asset-level {
+    font-size: 0.8rem;
+    color: #aaa;
+    font-weight: bold;
+    margin-top: 4px;
+    letter-spacing: 0.5px;
+}
+
+.asset-color-line {
+    margin-top: 2px;
+}
+
+/* ── Asset color line: only the color name is colored ───────────
+   Silver, Green, Blue, Indigo, Grey, Pale, Red, Gold, Invisible, N/A
+──────────────────────────────────────────────────────────────── */
+.asset-color-name[data-color="Silver"]    { color: #d8d8d8; }
+.asset-color-name[data-color="Green"]     { color: #4ade80; }
+.asset-color-name[data-color="Blue"]      { color: #60a5fa; }
+.asset-color-name[data-color="Indigo"]    { color: #818cf8; }
+.asset-color-name[data-color="Grey"]      { color: #9ca3af; }
+.asset-color-name[data-color="Pale"]      { color: #e8e6d9; }
+.asset-color-name[data-color="Red"]       { color: #f87171; }
+.asset-color-name[data-color="Gold"]      { color: #fbbf24; }
+.asset-color-name[data-color="Invisible"] { color: #888; font-style: italic; }
+.asset-color-name[data-color="N/A"]       { color: #aaa; }
+
+.asset-level-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.asset-level-row .asset-level-input {
+    flex: 0 0 auto;
+}
+
+.asset-owner {
+    font-size: 0.75rem;
+    color: #00fff6;
+    margin-top: 3px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.asset-owner.unassigned {
+    color: #666;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.asset-desc {
+    font-size: 0.85rem;
+    color: #ccc;
+    margin-top: 6px;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.asset-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.asset-edit-btn, .asset-del-btn {
+    border-radius: 4px;
+    padding: 3px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+    letter-spacing: 0.5px;
+    border: 1px solid;
+}
+
+.asset-edit-btn { background: #1a2a47; border-color: #2d4a7a; color: #88b8ff; }
+.asset-edit-btn:active { background: #2d4a7a; }
+
+.asset-del-btn { background: #4a1a1a; border-color: #7a2a2a; color: #ff8888; }
+.asset-del-btn:active { background: #7a2a2a; }
+
+/* ── Type color coding (border + badge) ─────────────────────────
+   Spell        — violet
+   Incantation  — cyan
+   Ephemera     — gold
+   Kindled      — ember orange
+   Secret       — magenta
+   Order        — blue
+   Forte        — green
+──────────────────────────────────────────────────────────────── */
+.asset-card[data-type="Spell"]       { border-left-color: #a78bfa; }
+.asset-card[data-type="Incantation"] { border-left-color: #22d3ee; }
+.asset-card[data-type="Ephemera"]    { border-left-color: #fbbf24; }
+.asset-card[data-type="Kindled"]     { border-left-color: #f97316; }
+.asset-card[data-type="Secret"]      { border-left-color: #e879f9; }
+.asset-card[data-type="Order"]       { border-left-color: #60a5fa; }
+.asset-card[data-type="Forte"]       { border-left-color: #4ade80; }
+
+.asset-type-badge[data-type="Spell"]       { border-color: #a78bfa; color: #a78bfa; }
+.asset-type-badge[data-type="Incantation"] { border-color: #22d3ee; color: #22d3ee; }
+.asset-type-badge[data-type="Ephemera"]    { border-color: #fbbf24; color: #fbbf24; }
+.asset-type-badge[data-type="Kindled"]     { border-color: #f97316; color: #f97316; }
+.asset-type-badge[data-type="Secret"]      { border-color: #e879f9; color: #e879f9; }
+.asset-type-badge[data-type="Order"]       { border-color: #60a5fa; color: #60a5fa; }
+.asset-type-badge[data-type="Forte"]       { border-color: #4ade80; color: #4ade80; }
+
+/* ── Add/edit form ───────────────────────────────────────────── */
+.asset-form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.asset-form-label {
+    font-size: 0.75rem;
+    color: #aaa;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.asset-select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: #2a2a2a;
+    cursor: pointer;
+}
+
+.asset-checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.asset-checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #2a2a2a;
+    border: 1px solid #555;
+    border-radius: 14px;
+    padding: 4px 10px 4px 8px;
+    font-size: 0.8rem;
+    color: #ccc;
+    cursor: pointer;
+    user-select: none;
+}
+
+.asset-checkbox-item input[type="checkbox"] {
+    accent-color: #00adb5;
+    cursor: pointer;
+    margin: 0;
+}
+
+.asset-checkbox-item:has(input:checked) {
+    border-color: #00adb5;
+    color: #00fff6;
+    background: #163a3d;
+}
+
+.asset-checkbox-empty {
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+}
+
+.asset-level-input {
+    max-width: 100px;
+}
+
+.asset-textarea {
+    resize: vertical;
+    min-height: 70px;
+    font-family: inherit;
+    line-height: 1.4;
+}
+
+.asset-form-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 4px;
+}
+
+.asset-form-actions .char-btn {
+    flex: 0 0 auto;
+}
+
+#asset-cancel-btn { background: #333; border-color: #555; color: #ccc; }
+#asset-cancel-btn:active { background: #444; }
+
+#asset-save-btn { background: #1a472a; border-color: #2d6a42; color: #7fff9a; }
+#asset-save-btn:active { background: #2d6a42; }
+
+@media (max-width: 480px) {
+    .asset-form-actions { justify-content: stretch; }
+    .asset-form-actions .char-btn { flex: 1 1 0; }
+}

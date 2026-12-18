@@ -1,0 +1,82 @@
+[
+    {
+        "id": "skill_55a6ce468dcb4405",
+        "name": "Dodge",
+        "category": "Action",
+        "description": "",
+        "characters": [
+            {
+                "name": "Kathia",
+                "level": 1
+            },
+            {
+                "name": "Soma",
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": "skill_278fd6f95c033fd2",
+        "name": "Stealth",
+        "category": "Action",
+        "description": "",
+        "characters": [
+            {
+                "name": "Soma",
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": "skill_ce9c618773166e13",
+        "name": "Art Manifestation",
+        "category": "Narrative",
+        "description": "",
+        "characters": [
+            {
+                "name": "Kathia",
+                "level": 3
+            },
+            {
+                "name": "Soma",
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": "skill_f679f06f38225a96",
+        "name": "Freeform Magic",
+        "category": "Narrative",
+        "description": "",
+        "characters": [
+            {
+                "name": "Soma",
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": "skill_4c9b4e8b98eece54",
+        "name": "Persuasion",
+        "category": "Narrative",
+        "description": "",
+        "characters": [
+            {
+                "name": "Kathia",
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": "skill_e610ab56db5227f5",
+        "name": "Resist",
+        "category": "Action",
+        "description": "",
+        "characters": [
+            {
+                "name": "Kathia",
+                "level": 2
+            }
+        ]
+    }
+]

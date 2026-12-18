@@ -1,0 +1,326 @@
+[
+    {
+        "id": "asset_b83be7c9881b6b89",
+        "name": "Best at Night",
+        "type": "Forte",
+        "color": "Gold",
+        "level": 2,
+        "noCost": true,
+        "description": "I gain +1 to any action I undertake at night. Not an action.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_fdde3a5cd9e9a11a",
+        "name": "Night Visions",
+        "type": "Forte",
+        "color": "Indigo",
+        "level": 3,
+        "noCost": true,
+        "description": "Not only do I see as well at night as I do during the day, but I also gain 2 bene to my Perception pool when the sun sets. Not an action.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_49262aeb74c66bf2",
+        "name": "Moonlight Dancing",
+        "type": "Forte",
+        "color": "Green",
+        "level": 5,
+        "noCost": false,
+        "description": "I and one ally per level of this ability can fly through the air while the moon is above us. We move at the same speed as we would if we were running.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_d95a44013b1c6431",
+        "name": "Moonlight's Protection",
+        "type": "Forte",
+        "color": "Invisible",
+        "level": 8,
+        "noCost": true,
+        "description": "I clothe myself in protective moonlight. While the sun is set, I gain +2 Armor and all my defensive rolls are enhanced by +1 die. Not an action.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_5e7524ec2ee99821",
+        "name": "Calling Down the Moon",
+        "type": "Forte",
+        "color": "Pale",
+        "level": 9,
+        "noCost": false,
+        "description": "I summon a being that is a manifestation of the moon\u2019s nature and power. It is a being 3 levels lower than the level of this ability, but it gains +2 levels to its stealth and Perception actions. It performs one action I ask of it that it can complete within a few rounds.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_d17f502c8fbebb04",
+        "name": "Stalking the Night",
+        "type": "Forte",
+        "color": "Green",
+        "level": 3,
+        "noCost": true,
+        "description": "I am faster and more graceful at night. I know how to use the shadows to my advantage when I want to be unseen. I gain 3 bene to my Movement pool when the sun sets. Not an action.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_3107492baf01cd23",
+        "name": "Mirror Lurk",
+        "type": "Secret",
+        "color": "N\/A",
+        "level": 8,
+        "noCost": true,
+        "description": "You can step into a mirror if it is at least 2 feet (60 cm) wide. Once there, you can hide behind the reflection of an object and spy through the mirror as if it were a window. As an action, you can step out of the mirror, but no other actions are possible. If the mirror is damaged, you suffer 1 Wound and immediately appear, unable to act for one round.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_e95e80cccdd87555",
+        "name": "Practiced Weaves",
+        "type": "Order",
+        "color": "N\/A",
+        "level": 1,
+        "noCost": true,
+        "description": "Waxing Focus: Illumination + Silence: +X to Significant mental action\nMoonburns: Damage + Illumination: Burning damage",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_b9445f77e8dccc7c",
+        "name": "Evil Eye",
+        "type": "Spell",
+        "color": "N\/A",
+        "level": 0,
+        "noCost": true,
+        "description": "A person within short range has 1 vex in a random pool if a PC, or \u20131 level on a random action if an NPC.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_0e512524afb6463a",
+        "name": "Rapid Read",
+        "type": "Spell",
+        "color": "N\/A",
+        "level": 0,
+        "noCost": true,
+        "description": "You read an entire book simply by touching it for a minute.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_6b0223155aa44d6c",
+        "name": "Decisiveness of the Blade",
+        "type": "Spell",
+        "color": "Green",
+        "level": 2,
+        "noCost": false,
+        "description": "I add bene to my Accuracy pool. This spell costs me only 1 Sorcery to cast if I do so while holding any blade",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_56b4651e01917675",
+        "name": "Chalice of Weal or Woe",
+        "type": "Spell",
+        "color": "Green",
+        "level": 2,
+        "noCost": false,
+        "description": "I create a golden chalice filled with a honeyed wine. When I conjure it, I decide if the wine will be weal (restorative) or woe (poison). One person may drink from the chalice, healing 1 Wound and all Injuries if I chose weal, or suffering 1 Wound if I chose woe. Either way, the chalice then disappears. If no one drinks from the chalice by the time the sun next rises or sets, or if the wine is poured out (even into another \ncontainer), the chalice disappears.\nFacet: Water",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_7f0353d73558f69c",
+        "name": "Eyes of a Cat",
+        "type": "Spell",
+        "color": "Gold",
+        "level": 2,
+        "noCost": false,
+        "description": "My eyes transform into those of a cat, and I can see in the dark as if it were light.\nDepletion: When the sun next rises.",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_315e338263d18a2e",
+        "name": "Elegy of Opportunity",
+        "type": "Spell",
+        "color": "Pale",
+        "level": 4,
+        "noCost": false,
+        "description": "Whenever someone close by me dies, one of my pools is restored. A skull-like visage appears about my head each time the spell's effect triggers.\nDepletion: 0-2 (each hour)\nFacet: Death",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_36f18f3ec6921ae0",
+        "name": "Exiguous Appeasement",
+        "type": "Spell",
+        "color": "Silver",
+        "level": 1,
+        "noCost": false,
+        "description": "I conjure a trifle that will please a specific nearby being I choose. The object is impractical and inexpensive, but delightful to the target. Examples include a piece of their favorite candy, a paper origami of their favorite animal, or a glass bead that is their favorite color. I don\u2019t control what I create, but I know it will please them if I give it as a gift. In certain circumstances, it might grant me a one-time bonus to an interaction.",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_4a16cdcaeaadc7f8",
+        "name": "The Phoenix Broods in Silence",
+        "type": "Incantation",
+        "color": "Green",
+        "level": 6,
+        "noCost": true,
+        "description": "If you rest, uterly silent for atlest ten minutes your Wounds and Anguish are restored and your pools are refreshed.",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_0ff98ee9c14aaa25",
+        "name": "Clemency",
+        "type": "Spell",
+        "color": "Blue",
+        "level": 4,
+        "noCost": false,
+        "description": "I force someone hostile to show me mercy and forgiveness. The being does not attack and even allows me to retreat, as long as I do not move toward them or into an area of which they are protective. Any hostile action on my part or the part of anyone clearly allied with me ends the spell and my defenses against the being suffer a -1 penalty forever. \nFor each additional point spent casting the spell, I can potentially add another target, but this does not affect the spell's level.",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_d69a77dd933f9af2",
+        "name": "Heart like an Unspent Coin",
+        "type": "Incantation",
+        "color": "Silver",
+        "level": 9,
+        "noCost": true,
+        "description": "You create an exact duplicate of yourself. The duplicate also has your skills, knows your spells, and has all your abilities, but magical objects\u2014including kindled objects\u2014are not replicated. Each self can take actions simultaneously, but both share stat pools, Injuries, Wounds, and Anguish. When the incantation depletes and only one of you remains, you can choose to be where either self stood.\nDepletion: 0 (check each round)",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_4c291729f199e164",
+        "name": "Crown of Chains",
+        "type": "Spell",
+        "color": "Silver",
+        "level": 3,
+        "noCost": false,
+        "description": "(+1 die)\nI conjure a crown made of woven chain links that cannot be removed from my \nhead until the spell depletes. As an action, I can cause the chains to extend from the crown to do one of four things.\n1. Attack a close target with a lash, inflicting \ndamage equal to the spell\u2019s level. \n2. Grasp a close, unsecured inanimate object that I could lift with one hand and bring it to me (grasping it with my hand is part of the action).\n3. Wrap around a close secured object to anchor myself (the chain can hold my weight).\n4. Attempt to grasp a close being and hold them fast, as if I were grabbing them with my own arms (using my Physicality if needed).\nDepletion: 0 (check each round)",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_a3f75e0337bfdc4d",
+        "name": "Ananym",
+        "type": "Ephemera",
+        "color": "Gold",
+        "level": 1,
+        "noCost": false,
+        "description": "(+1 die)\nForm: Icon of a creature that is half demon, half angelIf this icon is touched to a demon, the demon becomes an angel. If touched to an angel, it becomes a demon. The being\u2019s level and powers do not change (unless they must to fit the creature\u2019s new nature), but their appearance and outlook does. Their name also changes, becoming whatever it used to be, but backward, or as close as possible while still being pronounceable. They may not be happy about the change, but they will always act according to their new nature. When the effect ends, they may be even less happy as they return entirely to normal.\nDepletion: 0 (check each round)",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_90f2e329cf686448",
+        "name": "MY OWN BLOOD",
+        "type": "Forte",
+        "color": "Red",
+        "level": 1,
+        "noCost": false,
+        "description": "If I cut myself, inflicting damage at least equal to the level of this ability, the next spell I cast that inflicts damage will inflict additional damage equal to what I just inflicted on myself.",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_9fefd4e43c0608d5",
+        "name": "RAZORS OF HEAVEN",
+        "type": "Forte",
+        "color": "Red",
+        "level": 3,
+        "noCost": false,
+        "description": "Bloody angel feathers fall around a nearby target, cutting them like razors. They suffer damage equal to the level \nof this ability.",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_5e51a861a9614f8e",
+        "name": "WALK AWAY FROM FLESH",
+        "type": "Forte",
+        "color": "Gold",
+        "level": 3,
+        "noCost": false,
+        "description": "I reject my own flesh in favor of new flesh that is leathery, wrapped in steel chains, and covered in barbs and spikes. I gain +1 Armor, and if anyone touches me, they suffer 1 point of damage.\nDepletion: Ends automatically at the end of the next combat encounter",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_5b52d06e97533c61",
+        "name": "BLOODY HALO",
+        "type": "Forte",
+        "color": "Gold",
+        "level": 5,
+        "noCost": false,
+        "description": "One portion of my body appears to have been dipped into fresh blood. I gain benefits based on the portion that I choose when I activate this ability:\n\u2726 Hand: My hand and forearm glisten red with blood, and my hand becomes a razor-sharp claw. I can make level 3 physical attacks that inflict 5 points of damage.\n\u2726 Head: My face, dripping with warm blood, contorts into a rictus grin. I can see through solid matter up to 1 foot (30 cm) thick.\n\u2726 Torso: My midsection is drenched in blood, and I gain +2 to all defenses.\n\u2726 Feet: My feet and lower legs are covered in blood, and \nI can move up to a long distance on my turn and still take an action.\nDepletion: 0 (check each round)",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_60e1c8bd48fe3f8c",
+        "name": "TAP THE PRIMAL CURRENT",
+        "type": "Forte",
+        "color": "Green",
+        "level": 6,
+        "noCost": false,
+        "description": "I loose the primal, violent nature within me and gain strength from it, even as I lose higher functions. I gain 2 bene and +1 die enhancement to Physicality, Accuracy, and Movement, but I also gain 2 vex to Intellect and Interaction.",
+        "characters": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "asset_25baccdeb4e14a8b",
+        "name": "Enhanced Weave",
+        "type": "Order",
+        "color": "N\/A",
+        "level": 0,
+        "noCost": true,
+        "description": "Illumination\n\nUpon attaining 3rd degree, we select one of the qualities of an aggregate that we have access to, and if we use that quality in a weave, it costs 1 less bene from our Sorcery pool (minimum 1).",
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "asset_46204be243127d3b",
+        "name": "Threads",
+        "type": "Order",
+        "color": "N\/A",
+        "level": 0,
+        "noCost": true,
+        "description": "We have access to four aggregates and can weave up to three of them at a time. Weaving in a third aggregate might simply expand the breadth of an effect, but it might also magnify it. If two aggregates of the three have similar or identical qualities, the level of the effect is increased by +1 (without increasing the cost), depending on the circumstance. For example, a level 3 effect that weaves Fire, Freedom, and Moonlight could use the movement quality from both Fire and Freedom and the quiet quality from Moonlight to make a stealthy movement effect that operates as level 4 but still costs only 3 Sorcery.",
+        "characters": [
+            "Soma"
+        ]
+    }
+]

@@ -1,0 +1,25 @@
+/* Tappable item cards (items with effects). Only the outline changes;
+   text and badges keep their normal brightness. Load AFTER assets.css.
+   The colored left edge (Kindled orange etc.) is dimmed too when off. */
+
+.asset-card.item-toggle {
+    cursor: pointer;
+    border-top-color: #8a8a8a;
+    border-right-color: #8a8a8a;
+    border-bottom-color: #8a8a8a;
+}
+
+.asset-card.item-toggle.item-disabled {
+    border-top-color: #2e2e2e;
+    border-right-color: #2e2e2e;
+    border-bottom-color: #2e2e2e;
+    border-left-color: #3a3a3a;
+}
+
+.asset-card.item-toggle.item-disabled[data-type="Kindled"] {
+    border-left-color: #5a3010;
+}
+
+.asset-card.item-toggle.item-disabled[data-type="Object of Power"] {
+    border-left-color: #1a2a5a;
+}

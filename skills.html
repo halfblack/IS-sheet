@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invisible Sun Skills</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets.css">
+    <link rel="stylesheet" href="skills.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <!-- HEADER / ADD -->
+        <div class="section">
+            <div class="section-title">SKILLS</div>
+            <div class="char-bar">
+                <button id="btn-back" class="char-btn" type="button" onclick="window.location.href='index.html'" style="background: #1a2a47; border-color: #2d4a7a; color: #88b8ff;">&larr; BACK TO SHEET</button>
+                <button id="btn-add-skill" class="char-btn" type="button">+ ADD SKILL</button>
+            </div>
+            <div id="skill-status" class="char-status"></div>
+        </div>
+
+        <!-- LIBRARY -->
+        <div class="section">
+            <div class="section-title">LIBRARY</div>
+            <div class="asset-filter-row">
+                <label class="asset-form-label" for="skill-filter-character">Filter by character</label>
+                <select id="skill-filter-character" class="mgr-input asset-select">
+                    <option value="__all__">All characters</option>
+                    <option value="">— Unassigned —</option>
+                </select>
+            </div>
+            <div class="asset-type-tabs" id="skill-category-tabs"></div>
+            <div class="asset-list" id="skill-list"></div>
+        </div>
+
+    </div>
+
+    <!-- SKILL FORM DIALOG (add / edit) -->
+    <div class="mgr-overlay" id="skill-overlay">
+        <div class="mgr-dialog">
+            <div class="mgr-header">
+                <span class="mgr-title" id="skill-dialog-title">ADD SKILL</span>
+                <button class="mgr-close" id="skill-close" type="button">✕</button>
+            </div>
+            <div class="mgr-body">
+                <form id="skill-form">
+                    <input type="hidden" id="skill-id">
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="skill-name">Name</label>
+                        <input type="text" id="skill-name" class="mgr-input" maxlength="100" autocomplete="off" spellcheck="false" required>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="skill-category">Category</label>
+                        <select id="skill-category" class="mgr-input asset-select" required>
+                            <option value="" disabled selected>Select category…</option>
+                            <option value="Action">Action</option>
+                            <option value="Narrative">Narrative</option>
+                            <option value="Development">Development</option>
+                        </select>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label">Characters &amp; levels</label>
+                        <div class="skill-char-list" id="skill-characters-group">
+                            <div class="asset-checkbox-empty">No saved characters yet.</div>
+                        </div>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="skill-description">Description</label>
+                        <textarea id="skill-description" class="mgr-input asset-textarea" maxlength="4000" spellcheck="true"></textarea>
+                    </div>
+
+                    <div class="asset-form-actions">
+                        <button type="button" class="char-btn" id="skill-cancel-btn">CANCEL</button>
+                        <button type="submit" class="char-btn" id="skill-save-btn">SAVE</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="skills.js"></script>
+</body>
+</html>

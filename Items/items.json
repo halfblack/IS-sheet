@@ -1,0 +1,313 @@
+[
+    {
+        "id": "item_e9b3bff359ba80cf",
+        "name": "Cow Tools",
+        "description": "Tools of the Cow",
+        "cost": "",
+        "kindled": false,
+        "characters": [
+            "Soma"
+        ]
+    },
+    {
+        "id": "item_1fd2eb9021e01e6f",
+        "name": "Ebony Sortir",
+        "level": 3,
+        "form": "Curved ebony wand with leather handle.",
+        "color": "Gold",
+        "description": "The wielder gains 4 bene in Sorcery and 1 vex in Physicality.",
+        "cost": "4 MC",
+        "kindled": true,
+        "characters": [
+            "Soma"
+        ],
+        "effects": [
+            {
+                "target": "QUALIA\/SORCERY",
+                "pool": "bene",
+                "amount": 4
+            },
+            {
+                "target": "CERTES\/PHYSICALITY",
+                "pool": "vex",
+                "amount": 1
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_5043064bbda3b074",
+        "name": "Splitter Edge",
+        "level": 3,
+        "form": "Elegant kopis that evokes feeling of finality. This extremely sharp blade inflicts 4 points of damage.",
+        "color": "Blue",
+        "description": "The wielder gains 2 bene in Accuracy and 2 vex in Perception, as the blade's singular purpose narrows down wielders field of focus.",
+        "cost": "125 CO",
+        "kindled": true,
+        "characters": [
+            "Soma"
+        ],
+        "effects": [
+            {
+                "target": "CERTES\/ACCURACY",
+                "pool": "bene",
+                "amount": 2
+            },
+            {
+                "target": "CERTES\/PERCEPTION",
+                "pool": "vex",
+                "amount": 2
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_92fb965a74e9c50c",
+        "name": "Spidersilk Suit",
+        "level": 2,
+        "form": "Flattering but flexible suit.",
+        "color": "Green",
+        "description": "The wearer gains 2 bene in Movement.",
+        "cost": "3 GO",
+        "kindled": true,
+        "characters": [
+            "Soma"
+        ],
+        "effects": [
+            {
+                "target": "CERTES\/MOVEMENT",
+                "pool": "bene",
+                "amount": 2
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_936e7eea0a5d01ba",
+        "type": "Object of Power",
+        "name": "Suncatcher",
+        "level": 4,
+        "form": "This device channels the power of the sun and allows that power to be used for purposes, depending on what sun it looks under.",
+        "color": "",
+        "description": "Silver: You can create a single permanent mundane object that you can hold in one hand.\nGreen: You can create enough food to feed three people for one day.\nBlue: You gain +1 to all Resist rolls.\nIndigo: You can speak telepathically to someone close.\nGrey: You can create an illusion of yourself close to you.\nPale: You can summon a level 1 spirit that does as you command.\nRed: You can create an energy bomb that explodes when you desire, inflicting 1 point of damage in a small area.\nGold: You add 3 bene to one of your Certes pools.\nInvisible: You gain +1 to all Dodge rolls.",
+        "depletion": "0 (check each use)\nEffect(if applicable): 0\u20137 (check each hour)",
+        "cost": "",
+        "kindled": false,
+        "characters": [
+            "Soma"
+        ],
+        "effects": []
+    },
+    {
+        "id": "item_79b5cfa511487ec2",
+        "type": "Object of Power",
+        "name": "Luminescent Brush",
+        "level": 1,
+        "form": "Form: Enruned silver paintbrush",
+        "color": "Silver",
+        "description": "This paintbrush can be used to paint the air with light. The light paintings persist until the next sunrise.",
+        "depletion": "Object Depletion: 0 (check each use, but never more than once each day)",
+        "cost": "",
+        "kindled": false,
+        "characters": [],
+        "effects": []
+    },
+    {
+        "id": "item_521e189770d008bd",
+        "type": "Object of Power",
+        "name": "Tentacle Umbrella",
+        "level": 3,
+        "form": "Form: Black umbrella with tentacles drooping from the edges",
+        "color": "Green",
+        "description": "The tentacles of the umbrella reach out to hold targets that the owner attempts to strike, or move to otherwise guide the owner\u2019s aim, so the owner gains 3 bene in Accuracy.",
+        "depletion": "",
+        "cost": "",
+        "kindled": true,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [
+            {
+                "target": "CERTES\/ACCURACY",
+                "pool": "bene",
+                "amount": 3
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_54a0f677150d586e",
+        "type": "Object of Power",
+        "name": "Daetha Sword",
+        "level": 3,
+        "form": "Form: Huge sword that reeks of death",
+        "color": "Red",
+        "description": "This incredibly huge but lightweight sword inflicts 6 points of damage. The wielder gains 1 bene in Accuracy and 1 vex in Interaction.",
+        "depletion": "",
+        "cost": "",
+        "kindled": true,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [
+            {
+                "target": "QUALIA\/INTERACTION",
+                "pool": "vex",
+                "amount": 1
+            }
+        ],
+        "disabledFor": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "item_9b06f9f108482e4e",
+        "type": "Object of Power",
+        "name": "Spidersilk suit",
+        "level": 2,
+        "form": "Form: Flattering but flexible suitThe wearer gains 2 bene in Movement.",
+        "color": "Green",
+        "description": "",
+        "depletion": "",
+        "cost": "",
+        "kindled": true,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [
+            {
+                "target": "CERTES\/MOVEMENT",
+                "pool": "bene",
+                "amount": 2
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_f2585897b7e9d347",
+        "type": "Object of Power",
+        "name": "Dravan Hat",
+        "level": 2,
+        "form": "Form: Dapper hat",
+        "color": "Blue",
+        "description": "The wearer gains 2 bene in Interaction from this hat, as it not only looks sharp but also conveys information on social cues through instinct.",
+        "depletion": "",
+        "cost": "",
+        "kindled": true,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [
+            {
+                "target": "QUALIA\/INTERACTION",
+                "pool": "bene",
+                "amount": 2
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_3a17f1dd45066de7",
+        "type": "Object of Power",
+        "name": "Montreness Shoes",
+        "level": 3,
+        "form": "",
+        "color": "Gold",
+        "description": "The wearer gains 3 bene in Interaction when wearing these shoes, which subtly change to match the other items they\u2019re wearing.",
+        "depletion": "",
+        "cost": "",
+        "kindled": true,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [
+            {
+                "target": "QUALIA\/INTERACTION",
+                "pool": "bene",
+                "amount": 3
+            }
+        ],
+        "disabledFor": []
+    },
+    {
+        "id": "item_9c91799b4c3acca8",
+        "type": "Object of Power",
+        "name": "Inderglass Dress",
+        "level": 2,
+        "form": "Dress made of entwined glass plates.",
+        "color": "Blue",
+        "description": "The wearer gains 3 bene in Interaction and 1 vex in Movement.",
+        "depletion": "",
+        "cost": "",
+        "kindled": true,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [
+            {
+                "target": "QUALIA\/INTERACTION",
+                "pool": "bene",
+                "amount": 3
+            },
+            {
+                "target": "CERTES\/MOVEMENT",
+                "pool": "vex",
+                "amount": 1
+            }
+        ],
+        "disabledFor": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "item_1f428986688aeab1",
+        "type": "Object of Power",
+        "name": "Slaughtersword",
+        "level": 6,
+        "form": "One-handed sword with a blade of red glass.",
+        "color": "Red",
+        "description": "The wielder gains 1 scourge in Accuracy when they first pick up this sword. After they use it to kill a living creature of at least level 2, the scourge is removed and the wielder instead gains +2 to all attacks and damage with the sword. When the sun next rises, the scourge returns and the bonuses fade away\u2014until the wielder uses the sword to kill again. Only by discarding the sword while the bonuses are in effect can a character break out of the cycle.",
+        "depletion": "",
+        "cost": "",
+        "kindled": false,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": []
+    },
+    {
+        "id": "item_6c9604c35fa37ba0",
+        "type": "Mundane",
+        "name": "Silver river dress",
+        "level": null,
+        "form": "",
+        "color": "",
+        "description": "",
+        "depletion": "",
+        "cost": "",
+        "kindled": false,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": [],
+        "disabledFor": [
+            "Kathia"
+        ]
+    },
+    {
+        "id": "item_4867c3baf767e881",
+        "type": "Object of Power",
+        "name": "Ephemera Bag",
+        "level": 2,
+        "form": "Leather satchel",
+        "color": "Invisible",
+        "description": "Four ephemera objects, regardless of size, fit into the bag. Nothing else will fit into it. The objects within the bag do not count toward the owner\u2019s ephemera limit. Retrieving an object from the bag is always an action.",
+        "depletion": "",
+        "cost": "",
+        "kindled": false,
+        "characters": [
+            "Kathia"
+        ],
+        "effects": []
+    }
+]

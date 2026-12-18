@@ -1,0 +1,132 @@
+{
+    "stats": {
+        "injuries-WOUNDS": [
+            false,
+            false,
+            false
+        ],
+        "stats-WOUNDS": [
+            true,
+            true,
+            false
+        ],
+        "injuries-ANGUISH": [
+            false,
+            false,
+            false
+        ],
+        "stats-ANGUISH": [
+            false,
+            false,
+            false
+        ],
+        "stats-REST": [
+            false,
+            false,
+            false,
+            false
+        ]
+    },
+    "dynamic": {
+        "CHARACTER": [],
+        "CERTES": {
+            "ACCURACY": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            },
+            "PHYSICALITY": {
+                "beneCount": 4,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            },
+            "MOVEMENT": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            },
+            "PERCEPTION": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            }
+        },
+        "QUALIA": {
+            "INTERACTION": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            },
+            "INTELLECT": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            },
+            "SORCERY": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            },
+            "SORTILEGE": {
+                "beneCount": 0,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": []
+            }
+        }
+    },
+    "trackers": {
+        "ACUMEN_AVAIL": 0,
+        "ACUMEN_SPENT": 0,
+        "JOY": 0,
+        "DESPAIR": 0,
+        "CRUX_SPENT": 0,
+        "crystal": "",
+        "gem": "",
+        "mage": ""
+    }
+}

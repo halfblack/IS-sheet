@@ -1,0 +1,149 @@
+/* Skills reuse the Asset card / tab / form styles from assets.css.
+   This file only adds the skill-specific pieces. */
+
+#btn-add-skill { background: #1a472a; border-color: #2d6a42; color: #7fff9a; }
+#btn-add-skill:active { background: #2d6a42; }
+
+#skill-cancel-btn { background: #333; border-color: #555; color: #ccc; }
+#skill-cancel-btn:active { background: #444; }
+#skill-save-btn { background: #1a472a; border-color: #2d6a42; color: #7fff9a; }
+#skill-save-btn:active { background: #2d6a42; }
+
+/* ── Category colors: Action red, Narrative blue, Development green ── */
+.asset-type-tab[data-type="Action"].active      { border-color: #f87171; color: #f87171; }
+.asset-type-tab[data-type="Narrative"].active   { border-color: #60a5fa; color: #60a5fa; }
+.asset-type-tab[data-type="Development"].active { border-color: #4ade80; color: #4ade80; }
+
+.asset-card[data-type="Action"]      { border-left-color: #f87171; }
+.asset-card[data-type="Narrative"]   { border-left-color: #60a5fa; }
+.asset-card[data-type="Development"] { border-left-color: #4ade80; }
+
+.asset-type-badge[data-type="Action"]      { border-color: #f87171; color: #f87171; }
+.asset-type-badge[data-type="Narrative"]   { border-color: #60a5fa; color: #60a5fa; }
+.asset-type-badge[data-type="Development"] { border-color: #4ade80; color: #4ade80; }
+
+/* ── Manager card: who has the skill, and at what level ──────── */
+.skill-owners {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 6px;
+}
+
+.skill-owner-chip {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #00fff6;
+    background: #163a3d;
+    border: 1px solid #2d5a5f;
+    border-radius: 10px;
+    padding: 2px 8px;
+}
+
+.skill-owner-chip .skill-owner-level {
+    color: #fff;
+    margin-left: 6px;
+}
+
+/* ── Dialog: one row per character with its own level ────────── */
+.skill-char-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.skill-char-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.skill-char-row .asset-checkbox-item {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.skill-char-row .skill-char-level {
+    flex: 0 0 80px;
+    width: 80px;
+}
+
+.skill-char-row .skill-char-level:disabled {
+    opacity: 0.35;
+}
+
+/* ── Character sheet: the three skill groups ─────────────────── */
+.skill-groups {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.skill-group {
+    flex: 1 1 220px;
+    min-width: 0;
+    background: #262626;
+    border: 1px solid #3a3a3a;
+    border-top: 3px solid #666;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.skill-group[data-category="Action"]      { border-top-color: #f87171; }
+.skill-group[data-category="Narrative"]   { border-top-color: #60a5fa; }
+.skill-group[data-category="Development"] { border-top-color: #4ade80; }
+
+.skill-group-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ccc;
+    border-bottom: 1px solid #444;
+    padding-bottom: 3px;
+    margin-bottom: 4px;
+}
+
+.skill-row {
+    padding: 6px 2px;
+    border-bottom: 1px solid #333;
+}
+
+.skill-row:last-child { border-bottom: none; }
+
+.skill-row-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.skill-row-name {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #fff;
+    word-break: break-word;
+}
+
+.skill-row-level {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #00fff6;
+    white-space: nowrap;
+}
+
+.skill-row-desc {
+    font-size: 0.8rem;
+    color: #aaa;
+    margin-top: 3px;
+    line-height: 1.35;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.skill-empty {
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+    text-align: center;
+    padding: 10px 0;
+}

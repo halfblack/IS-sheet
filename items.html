@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invisible Sun Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets.css">
+    <link rel="stylesheet" href="items.css">
+    <link rel="stylesheet" href="effects.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <!-- HEADER / ADD -->
+        <div class="section">
+            <div class="section-title">INVENTORY</div>
+            <div class="char-bar">
+                <button id="btn-back" class="char-btn" type="button" onclick="window.location.href='index.html'" style="background: #1a2a47; border-color: #2d4a7a; color: #88b8ff;">&larr; BACK TO SHEET</button>
+                <button id="btn-add-item" class="char-btn" type="button">+ ADD ITEM</button>
+            </div>
+            <div id="item-status" class="char-status"></div>
+        </div>
+
+        <!-- LIBRARY -->
+        <div class="section">
+            <div class="section-title">LIBRARY</div>
+            <div class="asset-filter-row">
+                <label class="asset-form-label" for="item-filter-character">Filter by character</label>
+                <select id="item-filter-character" class="mgr-input asset-select">
+                    <option value="__all__">All characters</option>
+                    <option value="">— Unassigned —</option>
+                </select>
+            </div>
+            <div class="asset-list" id="item-list"></div>
+        </div>
+
+    </div>
+
+    <!-- ITEM FORM DIALOG (add / edit) -->
+    <div class="mgr-overlay" id="item-overlay">
+        <div class="mgr-dialog">
+            <div class="mgr-header">
+                <span class="mgr-title" id="item-dialog-title">ADD ITEM</span>
+                <button class="mgr-close" id="item-close" type="button">✕</button>
+            </div>
+            <div class="mgr-body">
+                <form id="item-form">
+                    <input type="hidden" id="item-id">
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-type">Item type</label>
+                        <select id="item-type" class="mgr-input asset-select">
+                            <option value="Mundane">Mundane Item</option>
+                            <option value="Object of Power">Object of Power</option>
+                        </select>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-name">Name</label>
+                        <div class="asset-level-row">
+                            <input type="text" id="item-name" class="mgr-input" maxlength="100" autocomplete="off" spellcheck="false" required>
+                            <!-- Only shown for Object of Power -->
+                            <label class="asset-checkbox-item" for="item-kindled" id="item-kindled-wrap" style="display:none;">
+                                <input type="checkbox" id="item-kindled">
+                                Kindled
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-level">Level</label>
+                        <input type="number" id="item-level" class="mgr-input asset-level-input" min="0" max="999" step="1" placeholder="Optional">
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-color">Color</label>
+                        <select id="item-color" class="mgr-input asset-select">
+                            <option value="">— None —</option>
+                            <option value="N/A">N/A</option>
+                            <option value="Silver">Silver</option>
+                            <option value="Green">Green</option>
+                            <option value="Blue">Blue</option>
+                            <option value="Indigo">Indigo</option>
+                            <option value="Grey">Grey</option>
+                            <option value="Pale">Pale</option>
+                            <option value="Red">Red</option>
+                            <option value="Gold">Gold</option>
+                            <option value="Invisible">Invisible</option>
+                        </select>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-form-text">Form</label>
+                        <textarea id="item-form-text" class="mgr-input asset-textarea" maxlength="4000" spellcheck="true"></textarea>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-description">Effect</label>
+                        <textarea id="item-description" class="mgr-input asset-textarea" maxlength="4000" spellcheck="true"></textarea>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-depletion">Depletion</label>
+                        <textarea id="item-depletion" class="mgr-input asset-textarea" maxlength="4000" spellcheck="true"></textarea>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="item-price">Price</label>
+                        <input type="text" id="item-price" class="mgr-input" maxlength="100" autocomplete="off" spellcheck="false" placeholder="Optional">
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label">Effects (always on, permanent)</label>
+                        <div class="effect-list" id="item-effects-list"></div>
+                        <button type="button" class="char-btn" id="item-add-effect-btn">+ ADD EFFECT</button>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label">Characters</label>
+                        <div class="asset-checkbox-group" id="item-characters-group">
+                            <div class="asset-checkbox-empty">No saved characters yet.</div>
+                        </div>
+                    </div>
+
+                    <div class="asset-form-actions">
+                        <button type="button" class="char-btn" id="item-cancel-btn">CANCEL</button>
+                        <button type="submit" class="char-btn" id="item-save-btn">SAVE</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="items.js"></script>
+</body>
+</html>

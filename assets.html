@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invisible Sun Assets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <!-- HEADER / ADD -->
+        <div class="section">
+            <div class="section-title">ASSETS</div>
+            <div class="char-bar">
+                <button id="btn-back" class="char-btn" type="button" onclick="window.location.href='index.html'" style="background: #1a2a47; border-color: #2d4a7a; color: #88b8ff;">&larr; BACK TO SHEET</button>
+                <button id="btn-add-asset" class="char-btn" type="button">+ ADD ASSET</button>
+            </div>
+            <div id="asset-status" class="char-status"></div>
+        </div>
+
+        <!-- LIBRARY -->
+        <div class="section">
+            <div class="section-title">LIBRARY</div>
+            <div class="asset-filter-row">
+                <label class="asset-form-label" for="asset-filter-character">Filter by character</label>
+                <select id="asset-filter-character" class="mgr-input asset-select">
+                    <option value="__all__">All characters</option>
+                    <option value="">— Unassigned —</option>
+                </select>
+            </div>
+            <div class="asset-type-tabs" id="asset-type-tabs"></div>
+            <div class="asset-list" id="asset-list"></div>
+        </div>
+
+    </div>
+
+    <!-- ASSET FORM DIALOG (add / edit) -->
+    <div class="mgr-overlay" id="asset-overlay">
+        <div class="mgr-dialog">
+            <div class="mgr-header">
+                <span class="mgr-title" id="asset-dialog-title">ADD ASSET</span>
+                <button class="mgr-close" id="asset-close" type="button">✕</button>
+            </div>
+            <div class="mgr-body">
+                <form id="asset-form">
+                    <input type="hidden" id="asset-id">
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="asset-name">Name</label>
+                        <input type="text" id="asset-name" class="mgr-input" maxlength="100" autocomplete="off" spellcheck="false" required>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="asset-type">Type</label>
+                        <select id="asset-type" class="mgr-input asset-select" required>
+                            <option value="" disabled selected>Select type…</option>
+                            <option value="Spell">Spell</option>
+                            <option value="Incantation">Incantation</option>
+                            <option value="Ephemera">Ephemera</option>
+                            <option value="Kindled">Kindled</option>
+                            <option value="Secret">Secret</option>
+                            <option value="Order">Order</option>
+                            <option value="Forte">Forte</option>
+                        </select>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="asset-color">Color</label>
+                        <select id="asset-color" class="mgr-input asset-select">
+                            <option value="N/A">N/A</option>
+                            <option value="Silver">Silver</option>
+                            <option value="Green">Green</option>
+                            <option value="Blue">Blue</option>
+                            <option value="Indigo">Indigo</option>
+                            <option value="Grey">Grey</option>
+                            <option value="Pale">Pale</option>
+                            <option value="Red">Red</option>
+                            <option value="Gold">Gold</option>
+                            <option value="Invisible">Invisible</option>
+                        </select>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="asset-level">Level</label>
+                        <div class="asset-level-row">
+                            <input type="number" id="asset-level" class="mgr-input asset-level-input" min="0" max="999" step="1" value="1">
+                            <label class="asset-checkbox-item" for="asset-no-cost">
+                                <input type="checkbox" id="asset-no-cost">
+                                No Cost
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label">Characters</label>
+                        <div class="asset-checkbox-group" id="asset-characters-group">
+                            <div class="asset-checkbox-empty" id="asset-characters-empty">No saved characters yet.</div>
+                        </div>
+                    </div>
+
+                    <div class="asset-form-row">
+                        <label class="asset-form-label" for="asset-description">Description</label>
+                        <textarea id="asset-description" class="mgr-input asset-textarea" maxlength="4000" spellcheck="true"></textarea>
+                    </div>
+
+                    <div class="asset-form-actions">
+                        <button type="button" class="char-btn" id="asset-cancel-btn">CANCEL</button>
+                        <button type="submit" class="char-btn" id="asset-save-btn">SAVE</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets.js"></script>
+</body>
+</html>

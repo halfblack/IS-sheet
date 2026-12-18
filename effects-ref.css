@@ -1,0 +1,339 @@
+/* Effects reference tab (book-icon tab + pane). Load AFTER tabs.css.
+   Everything here is prefixed fx- / view-tab-icon so it can't clash with
+   effects.css (the item-effects colours) or the character sheet styles.
+
+   Design rule for this tab: the effect TEXT is the brightest, largest thing
+   on screen. Chips, tags and headings stay muted grey so they never compete
+   with it. */
+
+/* ── Book-icon tab: narrow, so the four text tabs keep their space ── */
+.view-tab.view-tab-icon {
+    flex: 0 0 44px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.view-tab.view-tab-icon svg { display: block; }
+
+/* Five buttons on a small vertical phone: tighten the text tabs a little */
+@media (max-width: 400px) {
+    .view-tab:not(.view-tab-icon) {
+        font-size: 0.78rem;
+        letter-spacing: 0.3px;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+}
+
+/* position: sticky does not work while <body> clips with overflow-x: hidden
+   (that turns body into a scroll container that never scrolls). "clip" hides
+   the same overflow without making a scroll container. Browsers without
+   overflow: clip keep the old rule; only the sticky search bar is lost. */
+@supports (overflow: clip) {
+    body { overflow-x: clip; }
+}
+
+/* ── Sticky search bar ──────────────────────────────────────────── */
+.fx-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    /* stretch over the section's 5px padding so scrolling rows never
+       peek out at the sides */
+    margin: 0 -5px 4px;
+    padding: 6px 5px;
+    background: #2e2e2e;
+    border-bottom: 1px solid #444;
+}
+
+.fx-search-row {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.fx-search {
+    width: 100%;
+    background: #1a1a1a;
+    border: 1px solid #555;
+    color: #fff;
+    border-radius: 6px;
+    padding: 9px 36px 9px 10px;
+    font-family: inherit;
+    font-size: 16px; /* 16px stops iOS zooming the page on focus */
+    /* The sheet disables text selection globally; inputs must stay editable */
+    user-select: text;
+    -webkit-user-select: text;
+    -webkit-appearance: none;
+    appearance: none;
+}
+.fx-search:focus {
+    outline: 1px solid #777;
+    border-color: #777;
+}
+.fx-search::placeholder { color: #666; }
+/* We draw our own ✕; hide the browser's built-in one on type="search" */
+.fx-search::-webkit-search-cancel-button,
+.fx-search::-webkit-search-decoration { -webkit-appearance: none; display: none; }
+
+.fx-search-clear {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+    display: none;
+}
+.fx-search-clear.visible { display: block; }
+.fx-search-clear:active { color: #fff; }
+
+.fx-clear-all {
+    flex: 0 0 auto;
+    background: #333;
+    border: 1px solid #555;
+    color: #bbb;
+    border-radius: 6px;
+    padding: 9px 10px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    font-family: inherit;
+    display: none;
+}
+.fx-clear-all.visible { display: block; }
+.fx-clear-all:active { background: #444; }
+
+/* ── Collapsible filter groups (tap the header) ─────────────────── */
+.fx-filter-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #3a3a3a;
+    padding: 8px 2px;
+    color: #888;
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.fx-filter-head:active { color: #ccc; }
+
+.fx-filter-title { flex: 0 0 auto; }
+
+/* What's selected, shown while the group is collapsed */
+.fx-filter-sum {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #bbb;
+    font-weight: normal;
+    letter-spacing: 0.3px;
+    text-transform: none;
+}
+.fx-filter-head[aria-expanded="true"] .fx-filter-sum { display: none; }
+
+/* Chevron: points right when collapsed, down when open */
+.fx-chev {
+    margin-left: auto;
+    flex: 0 0 auto;
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.15s;
+}
+.fx-filter-head[aria-expanded="true"] .fx-chev { transform: rotate(45deg); }
+
+.fx-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px 0 6px;
+}
+.fx-chips[hidden] { display: none; }
+
+/* Chips: quiet when idle, only slightly lifted when selected */
+.fx-chip {
+    background: #262626;
+    border: 1px solid #444;
+    color: #888;
+    border-radius: 14px;
+    padding: 3px 9px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+}
+.fx-chip:active { background: #383838; }
+.fx-chip.active {
+    background: #3d3d3d;
+    color: #fff;
+    border-color: #888;
+}
+
+/* Level chips: small numbered pills */
+.fx-chip.fx-level {
+    min-width: 31px;
+    padding: 4px 0;
+    text-align: center;
+}
+
+/* ── Result count ───────────────────────────────────────────────── */
+.fx-status {
+    min-height: 22px;
+    margin: 8px 0 2px;
+    font-size: 0.72rem;
+    color: #777;
+}
+
+/* ── Results ────────────────────────────────────────────────────── */
+.fx-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* One group per level: heading + that level's rows */
+.fx-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Level heading: pinned under the search bar while its level is on screen,
+   then pushed away by the next level's heading. Solid background so rows
+   scroll cleanly underneath it. --fx-stick is the search bar's height
+   (set in effects-ref.js). */
+.fx-level-head {
+    position: sticky;
+    top: var(--fx-stick, 56px);
+    z-index: 10;
+    background: #3b3b3b;
+    border: 1px solid #505050;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #f2f2f2;
+}
+.fx-level-head .fx-dice {
+    color: #a8a8a8;
+    letter-spacing: 0.3px;
+    font-weight: normal;
+    font-size: 0.78rem;
+}
+
+.fx-row {
+    background: #262626;
+    border: 1px solid #333;
+    border-left: 3px solid #4a4a4a;
+    border-radius: 6px;
+    padding: 9px 11px;
+}
+
+/* The star of the show */
+.fx-text {
+    font-size: 1rem;
+    color: #f2f2f2;
+    line-height: 1.4;
+    word-break: break-word;
+}
+.fx-text mark {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+/* Meta line: small, grey, plain text separated by dots. No boxes. */
+.fx-meta {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 4px;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    color: #777;
+}
+.fx-tag { white-space: nowrap; }
+.fx-tag + .fx-tag::before {
+    content: "·";
+    margin: 0 6px;
+    color: #555;
+}
+.fx-tag.fx-tag-type {
+    color: #aaa;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-size: 0.68rem;
+}
+.fx-tag .fx-tag-k { color: #666; margin-right: 3px; }
+
+.fx-empty {
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+    text-align: center;
+    padding: 16px 0;
+}
+
+/* On wide screens don't stretch text lines across the whole monitor */
+@media (min-width: 900px) {
+    .fx-list { max-width: 900px; }
+}
+
+/* ── Jump-to-top button (Effects tab only, appears after scrolling) ── */
+.fx-to-top {
+    position: fixed;
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    z-index: 30;           /* above the sticky bars (20), below dialogs (1000) */
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(40, 40, 40, 0.92);
+    border: 1px solid #666;
+    border-radius: 50%;
+    color: #ddd;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.18s, visibility 0.18s;
+    -webkit-tap-highlight-color: transparent;
+}
+.fx-to-top.visible { opacity: 1; visibility: visible; }
+.fx-to-top:active { background: #555; color: #fff; }
+.fx-to-top svg { display: block; }
+@media (prefers-reduced-motion: reduce) { .fx-to-top { transition: none; } }

@@ -1,0 +1,11 @@
+/* Items reuse the Asset card / filter / form styles from assets.css
+   (including the orange Kindled border and badge).
+   This file only adds the item-manager button colors. */
+
+#btn-add-item { background: #1a472a; border-color: #2d6a42; color: #7fff9a; }
+#btn-add-item:active { background: #2d6a42; }
+
+#item-cancel-btn { background: #333; border-color: #555; color: #ccc; }
+#item-cancel-btn:active { background: #444; }
+#item-save-btn { background: #1a472a; border-color: #2d6a42; color: #7fff9a; }
+#item-save-btn:active { background: #2d6a42; }

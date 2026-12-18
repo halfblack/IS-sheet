@@ -1,0 +1,204 @@
+{
+    "stats": {
+        "injuries-WOUNDS": [
+            false,
+            false,
+            false
+        ],
+        "stats-WOUNDS": [
+            false,
+            false,
+            false
+        ],
+        "injuries-ANGUISH": [
+            false,
+            false,
+            false
+        ],
+        "stats-ANGUISH": [
+            false,
+            false,
+            false
+        ],
+        "stats-REST": [
+            false,
+            false,
+            true,
+            false
+        ]
+    },
+    "dynamic": {
+        "Kathia": [],
+        "CERTES": {
+            "ACCURACY": {
+                "beneCount": 2,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "PHYSICALITY": {
+                "beneCount": 4,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "MOVEMENT": {
+                "beneCount": 4,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "PERCEPTION": {
+                "beneCount": 3,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            }
+        },
+        "QUALIA": {
+            "INTERACTION": {
+                "beneCount": 4,
+                "beneTempCount": 5,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    true,
+                    true,
+                    true,
+                    false
+                ],
+                "beneTempActive": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                ],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 3,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "INTELLECT": {
+                "beneCount": 3,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "SORCERY": {
+                "beneCount": 8,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    true,
+                    true,
+                    true,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 3,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "SORTILEGE": {
+                "beneCount": 3,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            }
+        },
+        "\n                    INVENTORY\n                    MANAGE \u2192\n                ": [],
+        "\n                    SKILLS\n                    MANAGE \u2192\n                ": [],
+        "\n                    ASSETS\n                    MANAGE \u2192\n                ": [],
+        "EFFECTS": []
+    },
+    "trackers": {
+        "ACUMEN_AVAIL": 17,
+        "ACUMEN_SPENT": 31,
+        "JOY": 22,
+        "DESPAIR": 16,
+        "CRUX_SPENT": 9,
+        "crystal": "352",
+        "gem": "3",
+        "mage": "20",
+        "knowledge": "12"
+    },
+    "notes": {
+        "entries": []
+    }
+}

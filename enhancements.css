@@ -1,0 +1,236 @@
+/* Enhancements: "+ENH" button and purple die tokens on each Certes/Qualia
+   pool. Load AFTER style.css. */
+
+/* Head row: pool title (keeps its own bottom border) + the +ENH button */
+.subsection-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.subsection-head .subsection-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.enh-add-btn {
+    flex: 0 0 auto;
+    background: #444;
+    border: 1px solid #666;
+    color: #888;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    font-family: inherit;
+    line-height: 1.4;
+    -webkit-tap-highlight-color: transparent;
+}
+.enh-add-btn:active { background: #4a1f7a; }
+
+/* Token row: wraps onto extra lines; hidden entirely when empty */
+.enh-tokens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 0 0 8px;
+}
+.enh-tokens:empty { display: none; }
+
+/* A die: bright purple rounded square with a center pip */
+.enh-token {
+    flex: 0 0 auto;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border-radius: 6px;
+    border: 2px solid #b44cff;
+    background: radial-gradient(circle at center, #e2b3ff 0 2.5px, transparent 3px), rgba(180, 76, 255, 0.18);
+    box-shadow: 0 0 5px rgba(180, 76, 255, 0.6), inset 0 0 5px rgba(180, 76, 255, 0.25);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.enh-token:active { background-color: rgba(180, 76, 255, 0.4); }
+
+/* Advancement rules reference overlay. Load AFTER style.css. */
+
+/* RULES button under Acumen / Crux totals */
+.adv-ref-btn {
+    display: block;
+    margin: 2px 0 0;
+    padding: 5px 12px;
+    background: #444;
+    border: 1px solid #666;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+}
+.adv-ref-btn:active { background: #6a4a2d; }
+
+/* Overlay: 95% of the screen */
+.adv-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: 1100;
+    align-items: center;
+    justify-content: center;
+}
+.adv-overlay.open { display: flex; }
+
+.adv-dialog {
+    width: 95vw;
+    height: 95vh;
+    height: 95dvh;
+    background: #1e1e1e;
+    border: 1px solid #444;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7);
+}
+
+.adv-header {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    background: #252525;
+    border-bottom: 1px solid #333;
+}
+
+.adv-close {
+    flex: 0 0 auto;
+    width: 34px;
+    height: 34px;
+    background: #444;
+    border: 1px solid #666;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+.adv-close:active { background: #555; }
+
+.adv-title {
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ccc;
+}
+
+.adv-body {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    padding: 10px 12px 24px;
+    user-select: text;
+    -webkit-user-select: text;
+}
+.adv-body * { user-select: text; -webkit-user-select: text; }
+
+.adv-h {
+    font-size: 1.05rem;
+    letter-spacing: 2px;
+    color: #fff;
+    border-bottom: 2px solid #444;
+    padding-bottom: 5px;
+    margin: 4px 0 8px;
+}
+.adv-h:not(:first-child) { margin-top: 22px; }
+
+
+
+.adv-intro {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.adv-card {
+    background: #262626;
+    border: 1px solid #3a3a3a;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+}
+
+.adv-card-top {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.adv-name {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #00fff6;
+}
+
+.adv-cost {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.adv-row {
+    font-size: 0.82rem;
+    color: #ccc;
+    line-height: 1.4;
+    margin-top: 4px;
+}
+.adv-row b { color: #888; letter-spacing: 0.5px; margin-right: 4px; }
+.adv-row ul { margin: 2px 0 0 18px; }
+
+.adv-note {
+    font-size: 0.82rem;
+    color: #bbb;
+    line-height: 1.4;
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px solid #333;
+}
+.adv-note i, .adv-note em { color: #ddd; }
+.adv-note strong { color: #fff; }
+
+.adv-foot {
+    font-size: 0.75rem;
+    color: #888;
+    font-style: italic;
+    margin: 4px 2px 0;
+    line-height: 1.4;
+}
+
+.adv-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    margin-top: 6px;
+}
+.adv-table th, .adv-table td {
+    border: 1px solid #3a3a3a;
+    padding: 5px 8px;
+    text-align: left;
+}
+.adv-table th { background: #2a2a2a; color: #ccc; letter-spacing: 0.5px; }
+.adv-table td { color: #ddd; }
+.adv-body [hidden] { display: none; }

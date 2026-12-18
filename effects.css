@@ -1,0 +1,111 @@
+/* Item effects: item-granted Bene/Vex dots, header counts, and the
+   effects editor in the item dialog. Load AFTER style.css. */
+
+/* ── Item dots: solid circles in the pool's accent color ──────────
+   Bene = blue, Vex = orange (the colors temp dots used to have). ── */
+.subsection .dots-container.bene-dots .item-sub .dot.item-dot {
+    border-style: solid;
+    border-color: #2a6a85;
+    background-color: transparent;
+    opacity: 0.6;
+    box-shadow: none;
+}
+.subsection .dots-container.bene-dots .item-sub .dot.item-dot.active {
+    border-color: #00bfff;
+    opacity: 1;
+    box-shadow: 0 0 5px rgba(0, 191, 255, 0.5), inset 0 0 5px rgba(0, 191, 255, 0.1);
+}
+
+.subsection .dots-container.vex-dots .item-sub .dot.item-dot {
+    border-style: solid;
+    border-color: #7a4400;
+    background-color: transparent;
+    opacity: 0.6;
+    box-shadow: none;
+}
+.subsection .dots-container.vex-dots .item-sub .dot.item-dot.active {
+    border-color: #ff8c00;
+    opacity: 1;
+    box-shadow: 0 0 5px rgba(255, 140, 0, 0.5), inset 0 0 5px rgba(255, 140, 0, 0.1);
+}
+
+/* ── Temp dots: white dashed circles (both Bene and Vex) ───────── */
+.subsection .dots-container .temp-sub .dot.temp-dot {
+    border-style: dashed;
+    border-color: #ffffff;
+    background-color: transparent;
+    opacity: 0.55;
+    box-shadow: none;
+}
+.subsection .dots-container .temp-sub .dot.temp-dot.active {
+    border-color: #ffffff;
+    opacity: 1;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.45), inset 0 0 5px rgba(255, 255, 255, 0.15);
+}
+
+/* ── Header count: X/Y (base+item+temp) ────────────────────────────
+   Number colors match the dots: item = pool accent, temp = white. ── */
+.dot-count .cnt-base { color: #aaa; }
+.dot-count .cnt-temp { color: #ffffff; }
+.dot-count[data-for="bene"] .cnt-item { color: #00bfff; }
+.dot-count[data-for="vex"]  .cnt-item { color: #ff8c00; }
+
+/* ── Object of Power: navy tag (same style as Kindled's orange).
+   Used by item cards on both the sheet and the inventory page.
+   A Kindled item uses data-type="Kindled" instead, which overrides
+   this. Mundane items get no data-type (plain grey). ─────────── */
+.asset-card[data-type="Object of Power"]       { border-left-color: #2f4fb8; }
+.asset-type-badge[data-type="Object of Power"] { border-color: #2f4fb8; color: #7f9cf5; }
+
+/* ── Effect line on item cards ─────────────────────────────────── */
+.item-effect-line {
+    color: #ffffff;
+    letter-spacing: 0.3px;
+}
+
+/* ── Effects editor (item dialog) ──────────────────────────────── */
+.effect-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.effect-list:empty::before {
+    content: "No effects.";
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+}
+
+.effect-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.effect-row .effect-target { flex: 2 1 0; min-width: 0; }
+.effect-row .effect-pool   { flex: 1 1 0; min-width: 0; }
+.effect-row .effect-amount { flex: 0 0 64px; width: 64px; }
+
+.effect-remove {
+    flex: 0 0 auto;
+    background: #4a1a1a;
+    border: 1px solid #7a2a2a;
+    color: #ff8888;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+}
+.effect-remove:active { background: #7a2a2a; }
+
+#item-add-effect-btn {
+    align-self: flex-start;
+    background: #2a2a2a;
+    border-color: #555;
+    color: #ccc;
+}
+#item-add-effect-btn:active { background: #444; }

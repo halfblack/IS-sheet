@@ -1,0 +1,212 @@
+{
+    "stats": {
+        "injuries-WOUNDS": [
+            false,
+            false,
+            false
+        ],
+        "stats-WOUNDS": [
+            false,
+            false,
+            false
+        ],
+        "injuries-ANGUISH": [
+            false,
+            false,
+            false
+        ],
+        "stats-ANGUISH": [
+            false,
+            false,
+            false
+        ],
+        "stats-REST": [
+            false,
+            false,
+            false,
+            false
+        ]
+    },
+    "dynamic": {
+        "Soma": [],
+        "CERTES": {
+            "ACCURACY": {
+                "beneCount": 3,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "PHYSICALITY": {
+                "beneCount": 3,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "MOVEMENT": {
+                "beneCount": 4,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "PERCEPTION": {
+                "beneCount": 3,
+                "beneTempCount": 1,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [
+                    false
+                ],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            }
+        },
+        "QUALIA": {
+            "INTERACTION": {
+                "beneCount": 2,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    true,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 1,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "INTELLECT": {
+                "beneCount": 3,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    false,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 0,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "SORCERY": {
+                "beneCount": 8,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 12,
+                "vexFilled": 0,
+                "enhCount": 0
+            },
+            "SORTILEGE": {
+                "beneCount": 4,
+                "beneTempCount": 0,
+                "vexCount": 0,
+                "vexTempCount": 0,
+                "beneActive": [
+                    true,
+                    true,
+                    false,
+                    false
+                ],
+                "beneTempActive": [],
+                "vexActive": [],
+                "vexTempActive": [],
+                "beneFilled": 2,
+                "vexFilled": 0,
+                "enhCount": 0
+            }
+        },
+        "\n                    INVENTORY\n                    MANAGE \u2192\n                ": [],
+        "\n                    SKILLS\n                    MANAGE \u2192\n                ": [],
+        "\n                    ASSETS\n                    MANAGE \u2192\n                ": [],
+        "EFFECTS": []
+    },
+    "trackers": {
+        "ACUMEN_AVAIL": 9,
+        "ACUMEN_SPENT": 19,
+        "JOY": 9,
+        "DESPAIR": 6,
+        "CRUX_SPENT": 14,
+        "crystal": "175",
+        "gem": "14",
+        "mage": "0",
+        "knowledge": "1"
+    },
+    "notes": {
+        "entries": [
+            {
+                "id": "nmxghih0pim9qr",
+                "name": "CA - Uncover a Secret (Elevate Spells)",
+                "color": "#00adb5",
+                "text": ""
+            },
+            {
+                "id": "nmxqkijbnetanu",
+                "name": "Mantra",
+                "color": "#d73920",
+                "text": "If empty head, or busy mind,\nA piece of wisdom I'll always find.\nPath to enlightenment is endless fight,\nBehold my power, visale insight."
+            }
+        ]
+    }
+}

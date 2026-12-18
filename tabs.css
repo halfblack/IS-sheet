@@ -1,0 +1,62 @@
+/* Tab bar + panes for index.html. Load AFTER style.css / assets.css.
+   Sections inside panes keep their existing styles unchanged. */
+
+.view-tabs {
+    display: flex;
+    gap: 5px;
+}
+
+.view-tab {
+    flex: 1 1 0;
+    min-width: 0;
+    background: #2a2a2a;
+    border: 1px solid #555;
+    border-radius: 8px;
+    color: #aaa;
+    padding: 10px 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.view-tab:active { background: #383838; }
+
+.view-tab.active {
+    background: #333;
+    color: #00fff6;
+    border-color: #00adb5;
+}
+
+/* Panes: hidden unless active. Active pane lays its sections out
+   exactly like .main-container does (column, 5px gap). */
+.view-pane {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.view-pane.active {
+    display: flex;
+    animation: pane-in 0.18s ease-out;
+}
+
+/* Gentle fade-in whenever a pane becomes visible. Starts at 55% opacity
+   (not 0) and has no movement, which avoids a flash on some browsers. */
+@keyframes pane-in {
+    from { opacity: 0.55; }
+    to   { opacity: 1; }
+}
+
+/* No browser tap-flash on the tab buttons (mobile) */
+.view-tab {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .view-pane.active { animation: none; }
+}
